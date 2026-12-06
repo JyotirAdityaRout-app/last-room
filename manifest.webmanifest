@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "THE LAST ROOM \u2014 Escape Experience",
+  "short_name": "THE LAST ROOM",
+  "description": "A polished mini escape-room puzzle game.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
